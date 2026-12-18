@@ -6,7 +6,7 @@ go-to: post_event if started = 1; start_menu if started = 0
 new-page: true
 go-to: start_menu_2
 
-= Social Democracy: An Alternate History
+= Danmark, Min Fædreland
 
 @start_menu_2
 
@@ -32,8 +32,8 @@ on-arrival: {!
 Q.started = 1;
 // time elapsed (in months)
 Q.time = 1;
-Q.year = 1928;
-Q.month = 1;
+Q.year = 1948;
+Q.month = 6;
 Q.week = 0;
 Q.week_checked = 0;
 // how many actions have been taken this month?
